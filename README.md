@@ -1,4 +1,5 @@
 # EntraID MCP Server (Microsoft Graph FastMCP)
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/hieuttmmo/entraid-mcp-server)](https://archestra.ai/mcp-catalog/hieuttmmo__entraid-mcp-server)
 
 This project provides a modular, resource-oriented FastMCP server for interacting with Microsoft Graph API. It is designed for extensibility, maintainability, and security, supporting advanced queries for users, sign-in logs, MFA status, and privileged users.
 
